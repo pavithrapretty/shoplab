@@ -1,1 +1,2 @@
-alert("JavaScript is connected!");
+const heading = document.querySelector("h1"); 
+console.log(heading);
