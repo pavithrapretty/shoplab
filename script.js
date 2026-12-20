@@ -6,3 +6,6 @@ button.addEventListener("click", function() {
     console.log("Button clicked");
     heading.style.color="red";
 });
+heading.addEventListener("click", function() {
+     heading.style.color = "blue";
+});
